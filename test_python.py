@@ -3,6 +3,6 @@ someNumber = 10
 if(someNumber > 0):
     print("Over zero")
 elif(someNumber < 0):
-    print("Bellow zerro")
+    print("Below zero")
 else:
     print("zerro")
