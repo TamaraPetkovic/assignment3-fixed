@@ -5,4 +5,4 @@ if(someNumber > 0):
 elif(someNumber < 0):
     print("Below zero")
 else:
-    print("zerro")
+    print("zero")
